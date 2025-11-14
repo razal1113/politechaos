@@ -523,11 +523,11 @@ const Menu = ({ pageRef }) => {
             <div className="menu-content-group">
               <p>Field Log</p>
 
-              <a href="https://www.instagram.com/codegridweb/" target="_blank">
+              <a href="https://www.instagram.com/" target="_blank">
                 Instagram
               </a>
 
-              <a href="https://www.youtube.com/@codegrid" target="_blank">
+              <a href="https://www.youtube.com/" target="_blank">
                 YouTube
               </a>
             </div>
@@ -539,7 +539,7 @@ const Menu = ({ pageRef }) => {
 
             <div className="menu-content-group">
               <p>Credits</p>
-              <p>Made by Codegrid</p>
+              <p>Made by Razal</p>
               <p>MWT. OCT2025</p>
             </div>
           </div>
